@@ -121,7 +121,6 @@ const EditStatus = () => {
             }}
           >
             <Breadcrumb.Item>Admin</Breadcrumb.Item>
-            <Breadcrumb.Item>แก้ไขสถานะตั๋ว</Breadcrumb.Item>
           </Breadcrumb>
           <div
             className="table-container"
